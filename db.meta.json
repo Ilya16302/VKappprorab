@@ -1,0 +1,34 @@
+﻿{
+    "updatedAt":  "2026-04-03T09:48:35",
+    "builder":  "vba-engine",
+    "source":  "macro Full.Кнопка_обновления",
+    "appVersion":  "V3.3.6",
+    "timings":  {
+                    "mirror_sec":  41.77,
+                    "vba_update_sec":  311.76,
+                    "export_wb_sec":  12.12,
+                    "export_opory_sec":  0.49,
+                    "export_lr_sec":  0.09,
+                    "export_welders_sec":  0.01,
+                    "export_zra_sec":  0.06,
+                    "catalog_index_sec":  12.06
+                },
+    "stats":  {
+                  "wb_rows":  434100,
+                  "opory_rows":  163642,
+                  "lr_rows":  9872,
+                  "welders_rows":  1510,
+                  "zra_rows":  27087,
+                  "catalog_index_rows":  434100,
+                  "catalog_index_iso":  33442
+              },
+    "catalogIndex":  {
+                         "file":  "catalog.summary.json",
+                         "rows":  434100,
+                         "iso":  33442,
+                         "lineChunks":  37,
+                         "buildSeconds":  11.08
+                     },
+    "packageHash":  "41a9426b101266f8883e40cdd5a0c404e83dd08fb85515a9b7fa56a17e928eed",
+    "version":  "20260403-094839"
+}
